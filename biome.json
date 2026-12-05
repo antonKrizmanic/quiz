@@ -1,5 +1,5 @@
 {
-    "$schema": "https://biomejs.dev/schemas/2.5.14/schema.json",
+    "$schema": "https://biomejs.dev/schemas/2.6.9/schema.json",
     "vcs": {
         "enabled": true,
         "clientKind": "git",
@@ -14,7 +14,8 @@
             "!dist",
             "!build",
             "!next-env.d.ts",
-            "!renovate.json"
+            "!renovate.json",
+            "!CHANGELOG.md"
         ]
     },
     "formatter": {

@@ -5,13 +5,7 @@ export function proxy(request: NextRequest) {
     const city = cityForHost(request.headers.get('host'));
     const headers = new Headers(request.headers);
     headers.set('x-quiz-city', city);
-    const response = NextResponse.next({ request: { headers } });
-    response.cookies.set('city', city, {
-        path: '/',
-        httpOnly: true,
-        sameSite: 'lax',
-    });
-    return response;
+    return NextResponse.next({ request: { headers } });
 }
 
 export const config = {
