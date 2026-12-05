@@ -1,7 +1,7 @@
 {
     "name": "ck-quiz",
     "version": "1.9.0",
-    "packageManager": "pnpm@12.24.0",
+    "packageManager": "pnpm@12.25.1",
     "scripts": {
         "dev": "next dev",
         "build": "next build --webpack",
@@ -11,9 +11,9 @@
         "format": "biome format . --write"
     },
     "dependencies": {
-        "@ui-sdk/core": "0.1.0-beta.18",
-        "@ui-sdk/react": "0.1.0-beta.18",
-        "lucide-react": "1.81.0",
+        "@ui-sdk/core": "0.1.0-beta.20",
+        "@ui-sdk/react": "0.1.0-beta.20",
+        "lucide-react": "1.84.0",
         "next": "16.5.0",
         "react": "19.3.1",
         "react-dom": "19.3.1"
