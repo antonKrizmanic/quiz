@@ -11,8 +11,8 @@
         "format": "biome format . --write"
     },
     "dependencies": {
-        "@ui-sdk/core": "0.1.0-beta.23",
-        "@ui-sdk/react": "0.1.0-beta.23",
+        "@ui-sdk/core": "0.1.0-beta.24",
+        "@ui-sdk/react": "0.1.0-beta.24",
         "lucide-react": "1.85.0",
         "next": "16.5.0",
         "react": "19.3.1",
